@@ -4,8 +4,8 @@ sky:
     host: localhost
     port: 3306
     database: sky_take_out
-    username: root
-    password: root
+    username: your-mysql-username
+    password: your-mysql-password
   alioss:
     endpoint: oss-cn-beijing.aliyuncs.com
     access-key-id: your-access-key-id
@@ -14,15 +14,15 @@ sky:
   redis:
     host: localhost
     port: 6379
-    password: 123456
+    password: your-redis-password
     database: 10
   wechat:
-    appid: wxffb3637a228223b8
-    secret: 84311df9199ecacdf4f12d27b6b9522d
-    mchid : 1561414331
-    mchSerialNo: 4B3B3DC35414AD50B1B755BAF8DE9CC7CF407606
-    privateKeyFilePath: D:\pay\apiclient_key.pem
-    apiV3Key: CZBK51236435wxpay435434323FFDuv3
-    weChatPayCertFilePath: D:\pay\wechatpay_166D96F876F45C7D07CE98952A96EC980368ACFC.pem
-    notifyUrl: https://58869fb.r2.cpolar.top/notify/paySuccess
-    refundNotifyUrl: https://58869fb.r2.cpolar.top/notify/refundSuccess
+    appid: your-wechat-appid
+    secret: your-wechat-secret
+    mchid : your-wechat-mchid
+    mchSerialNo: your-wechat-mch-serial-no
+    privateKeyFilePath: your-private-key-file-path
+    apiV3Key: your-wechat-api-v3-key
+    weChatPayCertFilePath: your-wechat-pay-cert-file-path
+    notifyUrl: https://your-domain.example.com/notify/paySuccess
+    refundNotifyUrl: https://your-domain.example.com/notify/refundSuccess
